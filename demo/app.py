@@ -24,8 +24,9 @@ def show_message(message):
 st.set_page_config(page_title="Nerd Bot")
 st.title("Nerd Bot: Harry Potter")
 st.caption(
-    "Answers come from the [Harry Potter Wiki](https://harrypotter.fandom.com) "
-    "([CC BY-SA](https://www.fandom.com/licensing)). Each question is answered on its own: the bot does not "
+    "Answers are based on text from the [Harry Potter Wiki](https://harrypotter.fandom.com), written by its "
+    "contributors and licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), cleaned and "
+    "split into chunks. Unofficial project. Each question is answered on its own: the bot does not "
     "remember earlier ones."
 )
 
