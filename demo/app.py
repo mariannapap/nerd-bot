@@ -21,8 +21,8 @@ def show_message(message):
                 st.text(chunk["text"])
 
 
-st.set_page_config(page_title="Nerd Bot", page_icon="⚡")
-st.title("⚡ Nerd Bot: Harry Potter")
+st.set_page_config(page_title="Nerd Bot")
+st.title("Nerd Bot: Harry Potter")
 st.caption(
     "Answers come from the [Harry Potter Wiki](https://harrypotter.fandom.com) "
     "([CC BY-SA](https://www.fandom.com/licensing)). Each question is answered on its own: the bot does not "
