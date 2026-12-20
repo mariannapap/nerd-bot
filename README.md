@@ -45,4 +45,6 @@ The BM25 and FAISS notebooks also need `bm25s PyStemmer faiss-cpu`.
 
 ## Data
 
-Text from the [Harry Potter Wiki](https://harrypotter.fandom.com) by its contributors, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), cleaned and chunked. Only short extracts are included, in the notebook outputs, under the same licence. Unofficial, non-commercial project, not affiliated with Fandom or the rights holders.
+Text from the [Harry Potter Wiki](https://harrypotter.fandom.com) by its contributors, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), cleaned and chunked. Only short extracts are included, in the notebook outputs, under the same licence.
+
+Harry Potter names and characters belong to J.K. Rowling and Warner Bros. This is an unofficial, non-commercial project, not affiliated with or endorsed by them or Fandom.
